@@ -41,8 +41,10 @@ def get_course_data(llm, chunk):
     data['url'] = f"https://graphacademy.neo4j.com/courses/{data['course']}/{data['module']}/{data['lesson']}"
     data['text'] = chunk.page_content
     data['embedding'] = get_embedding(llm, data['text'])
-
+    
     return data
+
+
 # end::get_course_data[]
 
 # tag::create_chunk[]
